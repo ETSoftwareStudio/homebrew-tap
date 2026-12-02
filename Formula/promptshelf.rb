@@ -2,24 +2,24 @@
 class Promptshelf < Formula
   desc "Save, fill and share prompts; installs the shelf command"
   homepage "https://github.com/ETSoftwareStudio/promptshelf"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ETSoftwareStudio/promptshelf/releases/download/v0.5.0/promptshelf-v0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6628e798ce458940185c0bd71c1ee1cc2b2831a9bcd7254f11fd09918976db77"
+      url "https://github.com/ETSoftwareStudio/promptshelf/releases/download/v0.6.0/promptshelf-v0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4dac05b2fc4bbb38321673c9445105f17e83959849e41070091781363d5194d1"
     end
     on_intel do
-      url "https://github.com/ETSoftwareStudio/promptshelf/releases/download/v0.5.0/promptshelf-v0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "cedc651c9c6039d0fae9f726d07affa37aa733c7a027e4aff3b5b8002d7d2321"
+      url "https://github.com/ETSoftwareStudio/promptshelf/releases/download/v0.6.0/promptshelf-v0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b1cc6653a1ef5c701bf13e14f012d6cad94c9a2294c7a5df401e1d8480b0cc44"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ETSoftwareStudio/promptshelf/releases/download/v0.5.0/promptshelf-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "bcb8e6c0559518c9ceb26c3e9d62d03ad3747947103c342b095d98003751b7ba"
+      url "https://github.com/ETSoftwareStudio/promptshelf/releases/download/v0.6.0/promptshelf-v0.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0bf6d2a8abdc5815061a1e2c8fec86091c7696656d20191ee797527de8a04078"
     end
   end
 
